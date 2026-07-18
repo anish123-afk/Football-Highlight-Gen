@@ -44,7 +44,6 @@ highlight-extractor/
 └── README.md
 ```
 
-```
 
 | Parameter | What it does | Adjust if... |
 |---|---|---|
