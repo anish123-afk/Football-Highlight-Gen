@@ -8,6 +8,8 @@
 
 <br>
 
+</div>
+
 ---
 
 ## What is this?
@@ -40,6 +42,8 @@ highlight-extractor/
 ├── output/                # Extracted highlight clips are saved here
 ├── highlight_extractor.py # Main script
 └── README.md
+```
+
 ```
 
 | Parameter | What it does | Adjust if... |
